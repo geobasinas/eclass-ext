@@ -1,0 +1,62 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  background: var(--gray-3);
+  color: var(--gray-11);
+}
+
+.badge::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.badge-on { background: var(--gray-4); color: var(--gray-12); }
+.badge-error { background: var(--gray-12); color: var(--gray-1); }
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-6);
+  border-radius: 8px;
+  background: var(--gray-2);
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--gray-5);
+  color: var(--gray-12);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.account { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.account-name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; }
+
+.alert {
+  display: flex;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-7);
+  border-radius: 8px;
+  background: var(--gray-3);
+  font-size: 12px;
+}
+
+.alert-strong { border-color: var(--gray-12); }
+.alert-title { font-weight: 600; margin-bottom: 2px; }
+.form-error { color: var(--gray-12); font-size: 12px; font-weight: 500; }
